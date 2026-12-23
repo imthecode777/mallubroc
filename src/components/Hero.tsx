@@ -6,7 +6,7 @@ export function Hero() {
       {/* Background Image - Responsive */}
       <div className="absolute inset-0 w-full h-full">
         <img
-          src="/hero-image.jpg"
+          src="/hero-image.png"
           alt="Bruce Banner"
           className="w-full h-full object-cover object-center"
         />
@@ -24,8 +24,8 @@ export function Hero() {
             transition={{ duration: 0.8, ease: "easeOut" }}
           >
             <h1 className="font-display leading-none tracking-tighter text-[15vw] sm:text-[12vw] md:text-hero">
-              <span className="block text-white">MALLU</span>
-              <span className="block text-white">BROC</span>
+              <span className="block text-white">I'M</span>
+              <span className="block text-white">AROMAL S.</span>
             </h1>
 
             <motion.p
@@ -35,7 +35,7 @@ export function Hero() {
               className="mt-6 md:mt-8 text-sm sm:text-base text-white/80 max-w-sm md:max-w-md leading-relaxed"
             >
               With 117K+ followers and collaborations across leading brands,
-              Mallu Broc brings stories to life through filmmaking, videography
+              Aromal S brings stories to life through filmmaking, videography
               and creative content.
             </motion.p>
           </motion.div>

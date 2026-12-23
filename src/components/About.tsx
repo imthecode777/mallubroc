@@ -23,7 +23,7 @@ export function About() {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-24 mb-24 lg:mb-32">
           <motion.div {...fadeInUp} className="order-2 lg:order-1">
             <img
-              src="https://zawpijbqdofhblcpwlky.supabase.co/storage/v1/object/sign/images/img01.jpeg?token=eyJraWQiOiJlNDA3MTMxOS1hZjE4LTQyZGEtOTgzYS1iZjJmMDkzYzRmNjMiLCJhbGciOiJFUzI1NiJ9.eyJ1cmwiOiJpbWFnZXMvaW1nMDEuanBlZyIsInNjb3BlIjoiZG93bmxvYWQiLCJpYXQiOjE3OTgwMjg2NjAsImV4cCI6MTgyOTU2NDY2MH0.vwv5Xy0dzPs9iO1dTHPYK7Dw_ZiNVQgeVtptNvREMQCk09K49eVxRMAUrceoQTHh25cjQgwQbStkuh6UMV87gQ"
+              src="https://zawpijbqdofhblcpwlky.supabase.co/storage/v1/object/sign/images/Moody%20Curly-Haired%20Mirror%20Selfie.png?token=eyJraWQiOiJlNDA3MTMxOS1hZjE4LTQyZGEtOTgzYS1iZjJmMDkzYzRmNjMiLCJhbGciOiJFUzI1NiJ9.eyJ1cmwiOiJpbWFnZXMvTW9vZHkgQ3VybHktSGFpcmVkIE1pcnJvciBTZWxmaWUucG5nIiwic2NvcGUiOiJkb3dubG9hZCIsImlhdCI6MTc5ODAzNTY3MiwiZXhwIjoxODI5NTcxNjcyfQ.fMXOW59CJDa87y3EqkNlOUPQf6GLIRmEV4jJhWzjPq6Ux0iWjEh2QdmLPdZu_Vcv0WizXiWq3AVqgKm4WP7NhQ"
               alt="Early work - Street photography"
               className="w-full h-auto grayscale"
             />
@@ -38,13 +38,12 @@ export function About() {
             className="order-1 lg:order-2 flex items-center"
           >
             <p className="text-base lg:text-lg text-gray-300 leading-relaxed">
-              Behind the camera is a creator driven by curiosity, creativity,
-              and a passion for visual storytelling. From exploring the art of
-              filmmaking to creating compelling brand campaigns, Mallu Broc has
-              built his journey through hands-on experience in videography,
-              content creation, and social media management. For him, every
-              frame is an opportunity to tell a story, and every idea is a
-              chance to create something memorable.
+              I'm Aromal, a filmmaker and content creator driven by curiosity,
+              creativity, and a passion for visual storytelling. From capturing
+              cinematic moments to bringing brand ideas to life, I explore every
+              opportunity through my lens. My journey is built on creating,
+              experimenting, and turning simple ideas into stories worth
+              remembering.
             </p>
           </motion.div>
         </div>
@@ -73,10 +72,10 @@ export function About() {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-24 mb-24 lg:mb-32">
           <motion.div {...fadeInUp} className="flex items-center lg:text-right">
             <p className="text-base lg:text-lg text-gray-300 leading-relaxed">
-              From creating short films to producing content for brands, Mallu
-              Broc has built his journey through videography, editing and social
-              media. Along the way, he's collaborated with diverse brands, met
-              incredible creative minds and turned ideas into visual stories.
+              From creating short films to producing content for brands, I've
+              built my journey through videography, editing and social media.
+              Along the way, I've collaborated with diverse brands, connected
+              with creative minds and transformed ideas into visual stories.
             </p>
           </motion.div>
 
@@ -99,7 +98,7 @@ export function About() {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-24">
           <motion.div {...fadeInUp}>
             <img
-              src="https://zawpijbqdofhblcpwlky.supabase.co/storage/v1/object/sign/images/Sporty%20Portrait%20in%20the%20Woodland.png?token=eyJraWQiOiJlNDA3MTMxOS1hZjE4LTQyZGEtOTgzYS1iZjJmMDkzYzRmNjMiLCJhbGciOiJFUzI1NiJ9.eyJ1cmwiOiJpbWFnZXMvU3BvcnR5IFBvcnRyYWl0IGluIHRoZSBXb29kbGFuZC5wbmciLCJzY29wZSI6ImRvd25sb2FkIiwiaWF0IjoxNzk4MDI1OTE0LCJleHAiOjE4Mjk1NjE5MTR9.U-HaDIUaJMzZv56zC2_-_WPbT_3W86TzlAW37AGJhJYKmUMU4WNNnKY1PiYqAoRUzLEXd7lNHCypeR8MVItakQ"
+              src="https://zawpijbqdofhblcpwlky.supabase.co/storage/v1/object/sign/images/Sporty%20Portrait%20in%20the%20Woodland.png?token=eyJraWQiOiJlNDA3MTMxOS1hZjE4LTQyZGEtOTgzYS1iZjJmMDkzYzRmNjMiLCJhbGciOiJFUzI1NiJ9.eyJ1cmwiOiJpbWFnZXMvU3BvcnR5IFBvcnRyYWl0IGluIHRoZSBXb29kbGFuZC5wbmciLCJzY29wZSI6ImRvd25sb2FkIiwiaWF0IjoxNzk4MDM2MjI2LCJleHAiOjE4Mjk1NzIyMjZ9.qPL079e7SFKuUEWtdeSfxI3bstDum3gBiFc1dHwfi9c4vxRHdy7kbLKVZRNTdUq0cMqVhmDvs4AJDBMT0oz3-w"
               alt="Bruce shooting for National Geographic"
               className="w-full h-auto grayscale"
             />
@@ -114,11 +113,11 @@ export function About() {
             className="flex items-center"
           >
             <p className="text-base lg:text-lg text-gray-300 leading-relaxed">
-              From brand campaigns to short films, Mallu Broc continued
-              expanding his creative journey through videography, editing and
-              social media. Working with brands across different industries, he
-              built his own visual identity, collaborated with creative teams
-              and eventually stepped into independent content creation.
+              From brand campaigns to short films, I've continued expanding my
+              creative journey through videography, editing and social media.
+              Working with brands across different industries has helped me
+              develop my visual identity, collaborate with creative teams and
+              grow as an independent content creator.
             </p>
           </motion.div>
         </div>

@@ -5,7 +5,7 @@ const experiences = [
     title: "Social Media Manager & Videographer",
     company: "Gulf Mobiles",
     image:
-      "https://images.jdmagicbox.com/comp/kollam/n1/9999px474.x474.230830204610.i5n1/catalogue/gulf-mobiles-kadakkal-kollam-mobile-phone-repair-and-services-mqtuytomj4.jpg",
+      "https://zawpijbqdofhblcpwlky.supabase.co/storage/v1/object/sign/images/gulfmobs.jpeg?token=eyJraWQiOiJlNDA3MTMxOS1hZjE4LTQyZGEtOTgzYS1iZjJmMDkzYzRmNjMiLCJhbGciOiJFUzI1NiJ9.eyJ1cmwiOiJpbWFnZXMvZ3VsZm1vYnMuanBlZyIsInNjb3BlIjoiZG93bmxvYWQiLCJpYXQiOjE3OTgwMzYyNTIsImV4cCI6MTgyOTU3MjI1Mn0.4brFaiQcn2sEzpdCTkZt-hNuu6Zpbu7D70QitMfFG7S-E0XwbDUU1PMWTUwgUtju6QZIbE4Md5VQPbf_s__94A",
     imageAlt: "Gulf Mobiles brand content production",
     location: "Kadakkal, Kollam",
     period: "2025 — Present",
