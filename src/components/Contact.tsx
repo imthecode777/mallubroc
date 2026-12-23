@@ -121,10 +121,9 @@ export function Contact() {
           className="mt-24 lg:mt-32 pt-8 border-t border-gray-900 flex flex-col md:flex-row justify-between items-center gap-4"
         >
           <p className="text-xs text-gray-600">
-            © {new Date().getFullYear()} Bruce Banner Photography. All rights
-            reserved.
+            © {new Date().getFullYear()} MALLU BROC. ALL RIGHTS RESERVED.
           </p>
-          <p className="text-xs text-gray-600">New York / London</p>
+          <p className="text-xs text-gray-600">KADAKKAL, KOLLAM</p>
         </motion.footer>
       </div>
     </section>
