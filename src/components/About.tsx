@@ -23,7 +23,7 @@ export function About() {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-24 mb-24 lg:mb-32">
           <motion.div {...fadeInUp} className="order-2 lg:order-1">
             <img
-              src="https://zawpijbqdofhblcpwlky.supabase.co/storage/v1/object/sign/images/WhatsApp%20Image%202026-12-23%20at%202.49.56%20PM%20(1).jpeg?token=eyJraWQiOiJlNDA3MTMxOS1hZjE4LTQyZGEtOTgzYS1iZjJmMDkzYzRmNjMiLCJhbGciOiJFUzI1NiJ9.eyJ1cmwiOiJpbWFnZXMvV2hhdHNBcHAgSW1hZ2UgMjAyNi0xMi0yMyBhdCAyLjQ5LjU2IFBNICgxKS5qcGVnIiwic2NvcGUiOiJkb3dubG9hZCIsImlhdCI6MTc5ODAyNTAzNCwiZXhwIjoxODI5NTYxMDM0fQ.wkb-otEP6d8JuvnlJt3M2nEh51K4SmStPAjFhbyCSWy3FAqAN2sV8TmFBVzRmgoprdYliPKs49_JpLW7amHpFg"
+              src="https://zawpijbqdofhblcpwlky.supabase.co/storage/v1/object/sign/images/img01.jpeg?token=eyJraWQiOiJlNDA3MTMxOS1hZjE4LTQyZGEtOTgzYS1iZjJmMDkzYzRmNjMiLCJhbGciOiJFUzI1NiJ9.eyJ1cmwiOiJpbWFnZXMvaW1nMDEuanBlZyIsInNjb3BlIjoiZG93bmxvYWQiLCJpYXQiOjE3OTgwMjg2NjAsImV4cCI6MTgyOTU2NDY2MH0.vwv5Xy0dzPs9iO1dTHPYK7Dw_ZiNVQgeVtptNvREMQCk09K49eVxRMAUrceoQTHh25cjQgwQbStkuh6UMV87gQ"
               alt="Early work - Street photography"
               className="w-full h-auto grayscale"
             />
