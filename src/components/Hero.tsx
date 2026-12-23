@@ -41,7 +41,7 @@ export function Hero() {
               className="mt-6 md:mt-8 text-sm sm:text-base text-white/80 max-w-sm md:max-w-md leading-relaxed"
             >
               With 117K+ followers and collaborations across leading brands,
-              Aromal S brings stories to life through filmmaking, videography
+              I brings stories to life through filmmaking, videography
               and creative content.
             </motion.p>
           </motion.div>
